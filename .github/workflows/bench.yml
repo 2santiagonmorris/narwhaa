@@ -42,7 +42,7 @@ jobs:
       with:
         path: ${{ runner.temp }}/benchmark-cache-directory
         key: ${{ runner.os }}-benchmark-cache-v1.0
-    - uses: airvzxf/cache-anything-new-action@v1.0.1
+    - uses: airvzxf/cache-anything-new-action@v2.2.1
       with:
         script: 'install.sh'
         is_cached: ${{ steps.cache-id.outputs.cache-hit }}
